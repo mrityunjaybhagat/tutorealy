@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, Outlet, useLocation } from 'react-router-dom'
+import { SITE } from '../data.js'
 
 const links = [
-  ['/', 'Home'], ['/about', 'About Us'], ['/contact', 'Contact'],
+  ['/', 'Home'], ['/about', 'About Us'], ['/register', 'Registration'], ['/classroom', 'Class Room'], ['/contact', 'Contact'],
 ]
 
 export default function Layout() {
@@ -33,7 +34,7 @@ export default function Layout() {
             ))}
             <li><Link to="/#videos">Videos</Link></li>
           </ul>
-          <Link className="btn sm" to="/contact">Free Demo</Link>
+          <Link className="btn sm" to="/login">Student Login</Link>
           <button className="burger" onClick={() => setOpen(!open)} aria-label="Menu">☰</button>
         </div>
       </header>
@@ -42,12 +43,12 @@ export default function Layout() {
         <div className="wrap foot">
           <div>
             <span className="tile"><img src="/logo.png" alt="TUTÖREALY" /></span>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p>{SITE.tagline}: an all-in-one online coaching platform.</p><p>{SITE.office}<br />Registered: {SITE.registered}<br />📞 {SITE.phone}</p>
           </div>
           <div><b>Explore</b>{links.map(([to, l]) => <Link key={to} to={to}>{l}</Link>)}</div>
-          <div><b>Legal</b><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+          <div><b>Legal</b><Link to="/login">Student Login</Link><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
         </div>
-        <div className="wrap copy">© 2026 TUTÖREALY. All rights reserved.</div>
+        <div className="wrap copy">© 2026 Tutorealy. All rights reserved.</div>
       </footer>
     </>
   )

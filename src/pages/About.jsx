@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import CounterStat from '../components/CounterStat.jsx'
+import { SITE } from '../data.js'
 
 const values = [
   ['🎯', 'Clarity', 'Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do eiusmod.'],
@@ -19,8 +20,8 @@ export default function About() {
   return (<>
     <section className="page-hero"><div className="wrap">
       <span className="eyebrow">About Us</span>
-      <h1>We make good teaching reach every home.</h1>
-      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <h1>Tutorealy School &amp; Career Guide</h1>
+      <p>An all-in-one online coaching platform bringing global learning standards to students in West Bengal, in their own language.</p>
     </div></section>
 
     <section><div className="wrap two">
@@ -31,7 +32,7 @@ export default function About() {
     </div></section>
 
     <section className="alt"><div className="wrap grid g3">
-      <div className="card reveal"><div className="ico">🌟</div><h3>Our Mission</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></div>
+      <div className="card reveal"><div className="ico">🌟</div><h3>Our Mission</h3><p>{SITE.mission}</p></div>
       <div className="card reveal"><div className="ico">🔭</div><h3>Our Vision</h3><p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip.</p></div>
       <div className="card reveal"><div className="ico">💡</div><h3>Our Approach</h3><p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore.</p></div>
     </div></section>

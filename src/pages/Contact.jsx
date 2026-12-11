@@ -1,10 +1,11 @@
 import { useState } from 'react'
+import { SITE } from '../data.js'
 
 const info = [
-  ['📍', 'Address', '123, Sample Street, City, State – 000000'],
-  ['📞', 'Phone', '+91 00000 00000'],
-  ['✉️', 'Email', 'hello@example.com'],
-  ['🕒', 'Hours', 'Mon–Sat, 9:00 AM – 7:00 PM'],
+  ['📍', 'Office Address', SITE.office],
+  ['🏢', 'Registered Address', SITE.registered],
+  ['📞', 'Contact No.', <a href={'tel:+91' + SITE.phone}>{SITE.phone}</a>],
+  ['✉️', 'Email', SITE.email],
 ]
 const empty = { name: '', phone: '', email: '', cls: '', message: '' }
 
